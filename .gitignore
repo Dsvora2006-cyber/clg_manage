@@ -1,0 +1,18 @@
+# Environment & secret files
+.env
+.env.*
+!.env.example
+
+# Dependencies & build outputs
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Uploaded user files & logs
+server/uploads/
+*.log
+npm-debug.log*
+
+# OS / Editor
+.DS_Store

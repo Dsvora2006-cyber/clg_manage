@@ -1,0 +1,9 @@
+{
+  "scripts": {
+    "dev": "node start-dev.mjs",
+    "start": "node start-dev.mjs"
+  },
+  "dependencies": {
+    "mongoose": "^9.11.4"
+  }
+}
