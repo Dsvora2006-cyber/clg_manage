@@ -1,0 +1,13 @@
+[core]
+	repositoryformatversion = 0
+	filemode = false
+	bare = false
+	logallrefupdates = true
+	symlinks = false
+	ignorecase = true
+[remote "origin"]
+	url = https://github.com/Dsvora2006-cyber/clg_manage.git
+	fetch = +refs/heads/*:refs/remotes/origin/*
+[user]
+	name = Dsvora2006-cyber
+	email = Dsvora2006-cyber@users.noreply.github.com
