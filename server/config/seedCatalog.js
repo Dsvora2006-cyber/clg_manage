@@ -1,7 +1,11 @@
+import dotenv from "dotenv";
 import mongoose from "mongoose";
+import { fileURLToPath } from "node:url";
 import connectDatabase from "./db.js";
 import Course from "../models/course.js";
 import Department from "../models/department.js";
+
+dotenv.config({ path: fileURLToPath(new URL("../.env", import.meta.url)) });
 
 const catalog = [
   {

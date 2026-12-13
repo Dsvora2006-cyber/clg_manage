@@ -1,12 +1,12 @@
 # Server setup
 
-The student enrollment form loads its Department and Course options from MongoDB. Start MongoDB, then run this once from the `server` directory to add the starter catalog:
+The student enrollment form loads its Department and Course options from MongoDB. The catalog seeder and API both use the connection settings in `server/.env`. Start MongoDB, then run this from the `server` directory to add the starter catalog:
 
 ```sh
 npm run seed:catalog
 ```
 
-The command is safe to rerun: it adds missing starter records without overwriting existing catalog entries. Start the API afterward with `npm run dev`.
+The command is safe to rerun: it adds missing starter records and updates matching starter courses. Start the API afterward with `npm run dev`.
 
 ## Student portal
 

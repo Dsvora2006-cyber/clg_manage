@@ -125,70 +125,11 @@ function EnrollmentSection({ title, description, children }) {
   );
 }
 
-const defaultDepartments = [
-  { _id: "6b03bb00a10d4c6dd893e25f", name: "Applied Sciences" },
-  { _id: "6b03bb00a10d4c6dd893e260", name: "Architecture" },
-  { _id: "6aeff4901ecb9d41a8d6072e", name: "Business Administration" },
-  { _id: "6b03bb00a10d4c6dd893e261", name: "Business Management" },
-  { _id: "6aeff4901ecb9d41a8d60731", name: "Commerce" },
-  { _id: "6aeff4901ecb9d41a8d6072b", name: "Computer Applications" },
-  { _id: "6aeef2eacedfaedf42c05519", name: "Computer Science & IT" },
-  { _id: "6b03bb00a10d4c6dd893e262", name: "Diploma Engineering (LJ Polytechnic)" },
-  { _id: "6b03bb00a10d4c6dd893e263", name: "Doctoral Program (Ph.D.)" },
-  { _id: "6aeff4901ecb9d41a8d60733", name: "Engineering" },
-  { _id: "6b03bb00a10d4c6dd893e264", name: "Event Management" },
-  { _id: "6aeff4901ecb9d41a8d60736", name: "Information Technology" },
-  { _id: "6b03bb00a10d4c6dd893e265", name: "Integrated Bachelor's Programme (After 10th)" },
-  { _id: "6b03bb00a10d4c6dd893e266", name: "Media and Communication" },
-  { _id: "6b03bb00a10d4c6dd893e267", name: "Pharmacy" },
-  { _id: "6b03bb00a10d4c6dd893e268", name: "Physiotherapy" },
-  { _id: "6b03bb00a10d4c6dd893e269", name: "Planning" },
-  { _id: "6b03bb00a10d4c6dd893e26a", name: "Sports Management" },
-];
-
-const defaultCourses = [
-  { _id: "6b03bb00ec61589d4b4e16b0", name: "B.Sc.", department: { _id: "6b03bb00a10d4c6dd893e25f", name: "Applied Sciences" } },
-  { _id: "6b03bb00ec61589d4b4e16b1", name: "M.Sc.", department: { _id: "6b03bb00a10d4c6dd893e25f", name: "Applied Sciences" } },
-  { _id: "6b03bb00ec61589d4b4e16b2", name: "B.Arch", department: { _id: "6b03bb00a10d4c6dd893e260", name: "Architecture" } },
-  { _id: "6b03bb00ec61589d4b4e16b3", name: "BBA", department: { _id: "6b03bb00a10d4c6dd893e261", name: "Business Management" } },
-  { _id: "6b03bb00ec61589d4b4e16b4", name: "iMBA", department: { _id: "6b03bb00a10d4c6dd893e261", name: "Business Management" } },
-  { _id: "6b03bb00ec61589d4b4e16b5", name: "MBA", department: { _id: "6b03bb00a10d4c6dd893e261", name: "Business Management" } },
-  { _id: "6aeff4901ecb9d41a8d6072f", name: "BBA", department: { _id: "6aeff4901ecb9d41a8d6072e", name: "Business Administration" } },
-  { _id: "6aeff4901ecb9d41a8d60730", name: "MBA", department: { _id: "6aeff4901ecb9d41a8d6072e", name: "Business Administration" } },
-  { _id: "6aeff4901ecb9d41a8d60732", name: "B.Com", department: { _id: "6aeff4901ecb9d41a8d60731", name: "Commerce" } },
-  { _id: "6aeff4901ecb9d41a8d6072c", name: "BCA", department: { _id: "6aeff4901ecb9d41a8d6072b", name: "Computer Applications" } },
-  { _id: "6aeff4901ecb9d41a8d6072d", name: "MCA", department: { _id: "6aeff4901ecb9d41a8d6072b", name: "Computer Applications" } },
-  { _id: "6b03bb00ec61589d4b4e16b6", name: "BSc-IT", department: { _id: "6aeff4901ecb9d41a8d6072b", name: "Computer Applications" } },
-  { _id: "6b03bb00ec61589d4b4e16b7", name: "MSc-IT", department: { _id: "6aeff4901ecb9d41a8d6072b", name: "Computer Applications" } },
-  { _id: "6aeef2fdcedfaedf42c0551a", name: "MCA", department: { _id: "6aeef2eacedfaedf42c05519", name: "Computer Science & IT" } },
-  { _id: "6b03b8ebec61589d4b4e16af", name: "BCA", department: { _id: "6aeef2eacedfaedf42c05519", name: "Computer Science & IT" } },
-  { _id: "6b03b8ebec61589d4b4e16ad", name: "B.Tech CSE", department: { _id: "6aeef2eacedfaedf42c05519", name: "Computer Science & IT" } },
-  { _id: "6b03b8ebec61589d4b4e16ae", name: "M.Tech CSE", department: { _id: "6aeef2eacedfaedf42c05519", name: "Computer Science & IT" } },
-  { _id: "6b03bb00ec61589d4b4e16b8", name: "Diploma Engineering", department: { _id: "6b03bb00a10d4c6dd893e262", name: "Diploma Engineering (LJ Polytechnic)" } },
-  { _id: "6b03bb00ec61589d4b4e16b9", name: "Ph.D.", department: { _id: "6b03bb00a10d4c6dd893e263", name: "Doctoral Program (Ph.D.)" } },
-  { _id: "6b03bb00ec61589d4b4e16ba", name: "B.E.", department: { _id: "6aeff4901ecb9d41a8d60733", name: "Engineering" } },
-  { _id: "6b03bb00ec61589d4b4e16bb", name: "M.E.", department: { _id: "6aeff4901ecb9d41a8d60733", name: "Engineering" } },
-  { _id: "6aeff4901ecb9d41a8d60734", name: "BTECH", department: { _id: "6aeff4901ecb9d41a8d60733", name: "Engineering" } },
-  { _id: "6aeff4901ecb9d41a8d60735", name: "MTECH", department: { _id: "6aeff4901ecb9d41a8d60733", name: "Engineering" } },
-  { _id: "6b03bb00ec61589d4b4e16bc", name: "BBA (Event Management)", department: { _id: "6b03bb00a10d4c6dd893e264", name: "Event Management" } },
-  { _id: "6aeff4901ecb9d41a8d60737", name: "Bscit", department: { _id: "6aeff4901ecb9d41a8d60736", name: "Information Technology" } },
-  { _id: "6aeff4901ecb9d41a8d60738", name: "Mscit", department: { _id: "6aeff4901ecb9d41a8d60736", name: "Information Technology" } },
-  { _id: "6b03bb00ec61589d4b4e16bd", name: "Integrated Bachelor's Programme (After 10th)", department: { _id: "6b03bb00a10d4c6dd893e265", name: "Integrated Bachelor's Programme (After 10th)" } },
-  { _id: "6b03bb00ec61589d4b4e16be", name: "BA (Media & Communication)", department: { _id: "6b03bb00a10d4c6dd893e266", name: "Media and Communication" } },
-  { _id: "6b03bb00ec61589d4b4e16bf", name: "MA (Media & Communication)", department: { _id: "6b03bb00a10d4c6dd893e266", name: "Media and Communication" } },
-  { _id: "6b03bb00ec61589d4b4e16c0", name: "B.Pharm.", department: { _id: "6b03bb00a10d4c6dd893e267", name: "Pharmacy" } },
-  { _id: "6b03bb00ec61589d4b4e16c1", name: "M.Pharm.", department: { _id: "6b03bb00a10d4c6dd893e267", name: "Pharmacy" } },
-  { _id: "6b03bb00ec61589d4b4e16c2", name: "BPT", department: { _id: "6b03bb00a10d4c6dd893e268", name: "Physiotherapy" } },
-  { _id: "6b03bb00ec61589d4b4e16c3", name: "MPT", department: { _id: "6b03bb00a10d4c6dd893e268", name: "Physiotherapy" } },
-  { _id: "6b03bb00ec61589d4b4e16c4", name: "M.Plan", department: { _id: "6b03bb00a10d4c6dd893e269", name: "Planning" } },
-  { _id: "6b03bb00ec61589d4b4e16c5", name: "BBA (Sports Management)", department: { _id: "6b03bb00a10d4c6dd893e26a", name: "Sports Management" } },
-];
-
 function StudentEnrollment() {
   const navigate = useNavigate();
   const [form, setForm] = useState(initialForm);
-  const [departments, setDepartments] = useState(defaultDepartments);
-  const [courses, setCourses] = useState(defaultCourses);
+  const [departments, setDepartments] = useState([]);
+  const [courses, setCourses] = useState([]);
   const [isLoadingDepartments, setIsLoadingDepartments] = useState(true);
   const [academicError, setAcademicError] = useState("");
   const [profilePhoto, setProfilePhoto] = useState(null);
@@ -201,13 +142,14 @@ function StudentEnrollment() {
     fetch("/api/catalog/departments")
       .then(readApiResponse)
       .then((records) => {
-        if (isCurrent && Array.isArray(records) && records.length > 0) {
-          setDepartments(records);
+        if (isCurrent) {
+          setDepartments(Array.isArray(records) ? records : []);
         }
       })
       .catch((requestError) => {
         if (isCurrent) {
-          console.warn("Could not load live departments:", requestError.message);
+          setDepartments([]);
+          setAcademicError(`Could not load departments: ${requestError.message}`);
         }
       })
       .finally(() => {
@@ -221,33 +163,20 @@ function StudentEnrollment() {
 
   useEffect(() => {
     const controller = new AbortController();
-    const coursesUrl = form.departmentId
-      ? `/api/catalog/courses?departmentId=${encodeURIComponent(form.departmentId)}`
-      : "/api/catalog/courses";
+    if (!form.departmentId) {
+      return () => controller.abort();
+    }
+
+    const coursesUrl = `/api/catalog/courses?departmentId=${encodeURIComponent(form.departmentId)}`;
     fetch(coursesUrl, { signal: controller.signal })
       .then(readApiResponse)
       .then((records) => {
-        if (Array.isArray(records) && records.length > 0) {
-          setCourses(records);
-        } else if (form.departmentId) {
-          const filtered = defaultCourses.filter(
-            (c) => c.department?._id === form.departmentId || c.department === form.departmentId,
-          );
-          setCourses(filtered.length > 0 ? filtered : defaultCourses);
-        } else {
-          setCourses(defaultCourses);
-        }
+        if (Array.isArray(records)) setCourses(records);
       })
       .catch((requestError) => {
         if (requestError.name !== "AbortError") {
-          if (form.departmentId) {
-            const filtered = defaultCourses.filter(
-              (c) => c.department?._id === form.departmentId || c.department === form.departmentId,
-            );
-            setCourses(filtered.length > 0 ? filtered : defaultCourses);
-          } else {
-            setCourses(defaultCourses);
-          }
+          setCourses([]);
+          setAcademicError(`Could not load courses: ${requestError.message}`);
         }
       });
 
@@ -261,22 +190,13 @@ function StudentEnrollment() {
       departmentId: newDeptId,
       courseId: "",
     });
-    if (newDeptId) {
-      const filtered = defaultCourses.filter(
-        (c) => c.department?._id === newDeptId || c.department === newDeptId,
-      );
-      setCourses(filtered.length > 0 ? filtered : defaultCourses);
-    } else {
-      setCourses(defaultCourses);
-    }
+    setCourses([]);
     setAcademicError("");
   };
 
   const handleCourseChange = (event) => {
     const selectedCourseId = event.target.value;
-    const course =
-      courses.find((item) => item._id === selectedCourseId) ||
-      defaultCourses.find((item) => item._id === selectedCourseId);
+    const course = courses.find((item) => item._id === selectedCourseId);
     setForm({
       ...form,
       departmentId: course?.department?._id || course?.department || form.departmentId,
@@ -473,9 +393,7 @@ function StudentEnrollment() {
                     onChange={handleCourseChange}
                     required
                   >
-                    <option value="">
-                      {courses.length ? "Select a course" : "Select a course"}
-                    </option>
+                    <option value="">Select a course</option>
                     {courses.map((course) => (
                       <option key={course._id} value={course._id}>
                         {course.name}{course.department?.name ? ` — ${course.department.name}` : ""}
